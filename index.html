@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMPLE is... | シンプルに豊かにくらす</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ヘッダー（左固定） -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">
+        <img src="images/logo.png" alt="SIMPLE is..." class="header__logo-img">
+      </div>
+      <div class="header__decoration">
+        <!-- 装飾要素 -->
+      </div>
+    </div>
+  </header>
+
+  <!-- ナビゲーション（右固定） -->
+  <nav class="nav">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="#concept" class="nav__link">Concept</a></li>
+      <li class="nav__item"><a href="#works" class="nav__link">Works</a></li>
+      <li class="nav__item"><a href="#reason" class="nav__link">Reason</a></li>
+      <li class="nav__item"><a href="#voice" class="nav__link">VOICE</a></li>
+      <li class="nav__item"><a href="#area" class="nav__link">area</a></li>
+      <li class="nav__item"><a href="#about" class="nav__link">about us</a></li>
+      <li class="nav__item"><a href="#company" class="nav__link">company</a></li>
+      <li class="nav__item"><a href="#contact" class="nav__link">tel</a></li>
+    </ul>
+  </nav>
+
+  <!-- ハンバーガーメニュー（1024px以上で表示） -->
+  <button class="hamburger" aria-label="メニューを開く">
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+    <span class="hamburger__line"></span>
+  </button>
+
+  <!-- メインコンテンツ（スライド対象） -->
+  <main class="main">
+    <!-- ファーストビュー -->
+    <section class="section__fv" id="fv">
+      <div class="section__fv__inner">
+        <h1 class="section__fv__title">
+          <span class="section__fv__title-main">Main Copy 3</span>
+          <span class="section__fv__title-sub">Main Copy 4</span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- コンセプト -->
+    <section class="section__concept" id="concept">
+      <div class="section__concept__inner">
+        <h2 class="section__concept__title">Concept Title</h2>
+        <figure class="section__concept__figure">
+          <img src="images/concept-main.jpg" alt="" class="section__concept__img">
+        </figure>
+        <p class="section__concept__lead">
+          これまでの住まいは、本当に必要なものだけが備わっているでしょうか。視点を180°変え、暮らしを見つめ直す。無駄を徹底的にそぎ落とし、機能と快適性の本質だけを追求することで、暮らしにゆとりと豊かさをもたらす新たな住宅空間が生まれました。
+        </p>
+        <div class="section__concept__grid">
+          <figure class="section__concept__figure section__concept__figure--large">
+            <img src="images/concept-1.jpg" alt="" class="section__concept__img">
+          </figure>
+          <figure class="section__concept__figure section__concept__figure--small">
+            <img src="images/concept-2.jpg" alt="" class="section__concept__img">
+          </figure>
+        </div>
+        <p class="section__concept__desc">
+          「SIMPLE is...」で 理想の住まいを手に入れてみませんか？ まずは、理想が見つかる、無料カタログ請求から。
+        </p>
+      </div>
+    </section>
+
+    <!-- 建築事例 -->
+    <section class="section__works" id="works">
+      <div class="section__works__inner">
+        <div class="section__works__header">
+          <h2 class="section__works__title">Examples Title</h2>
+        </div>
+
+        <div class="section__works__slider">
+          <article class="section__works__item">
+            <figure class="section__works__figure">
+              <img src="images/works-1.jpg" alt="" class="section__works__img">
+            </figure>
+            <div class="section__works__thumbs">
+              <button class="section__works__thumb"><img src="images/works-1-1.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-1-2.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-1-3.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-1-4.jpg" alt=""></button>
+            </div>
+            <h3 class="section__works__subtitle">光と風が通る中庭のある家</h3>
+            <p class="section__works__desc">プライバシーを確保しながら開放感を実現</p>
+          </article>
+
+          <article class="section__works__item">
+            <figure class="section__works__figure">
+              <img src="images/works-2.jpg" alt="" class="section__works__img">
+            </figure>
+            <div class="section__works__thumbs">
+              <button class="section__works__thumb"><img src="images/works-2-1.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-2-2.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-2-3.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-2-4.jpg" alt=""></button>
+            </div>
+            <h3 class="section__works__subtitle">白を基調とした上質な空間</h3>
+            <p class="section__works__desc">シンプルだからこそ際立つ素材感</p>
+          </article>
+
+          <article class="section__works__item">
+            <figure class="section__works__figure">
+              <img src="images/works-3.jpg" alt="" class="section__works__img">
+            </figure>
+            <div class="section__works__thumbs">
+              <button class="section__works__thumb"><img src="images/works-3-1.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-3-2.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-3-3.jpg" alt=""></button>
+              <button class="section__works__thumb"><img src="images/works-3-4.jpg" alt=""></button>
+            </div>
+            <h3 class="section__works__subtitle">中庭と土間収納で機能的に暮らす</h3>
+            <p class="section__works__desc">外観の美しさと機能性の調和</p>
+          </article>
+        </div>
+
+        <div class="section__works__controls">
+          <button class="section__works__btn section__works__btn--prev" aria-label="前へ"></button>
+          <button class="section__works__btn section__works__btn--next" aria-label="次へ"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 選ばれる理由 -->
+    <section class="section__reason" id="reason">
+      <div class="section__reason__inner">
+        <div class="section__reason__header">
+          <h2 class="section__reason__title">Examples Title</h2>
+        </div>
+
+        <div class="section__reason__cards">
+          <div class="section__reason__card">
+            <div class="section__reason__card-icon">
+              <div class="section__reason__card-number">01</div>
+            </div>
+            <p class="section__reason__card-txt">ご来場予約フォーム</p>
+          </div>
+          <div class="section__reason__card">
+            <div class="section__reason__card-icon">
+              <div class="section__reason__card-number">02</div>
+            </div>
+            <p class="section__reason__card-txt">ご来場予約フォーム</p>
+          </div>
+          <div class="section__reason__card">
+            <div class="section__reason__card-icon">
+              <div class="section__reason__card-number">03</div>
+            </div>
+            <p class="section__reason__card-txt">ご来場予約フォーム</p>
+          </div>
+        </div>
+
+        <div class="section__reason__slider">
+          <figure class="section__reason__figure">
+            <img src="images/reason.jpg" alt="" class="section__reason__img">
+          </figure>
+          <div class="section__reason__controls">
+            <button class="section__reason__btn section__reason__btn--prev" aria-label="前へ"></button>
+            <button class="section__reason__btn section__reason__btn--next" aria-label="次へ"></button>
+          </div>
+          <div class="section__reason__pagination"></div>
+        </div>
+
+        <h3 class="section__reason__subtitle">空間に不必要な線を消す「ラインレス」と 防犯性も高める、中に開く設計提案。</h3>
+        <p class="section__reason__desc">
+          ドア枠や巾木を省き、床と壁を滑らかにつなぐことで、開放感と美しさを両立。中庭を活かし、視線を遮りながら光と風を取り込むことで、防犯性もアップします。
+        </p>
+      </div>
+    </section>
+
+    <!-- お客様の声 -->
+    <section class="section__voice" id="voice">
+      <div class="section__voice__inner">
+        <div class="section__voice__header">
+          <h2 class="section__voice__title">Examples Title</h2>
+        </div>
+
+        <div class="section__voice__list">
+          <article class="section__voice__item">
+            <figure class="section__voice__figure">
+              <img src="images/voice-1.jpg" alt="" class="section__voice__img">
+            </figure>
+            <p class="section__voice__name">T様（岡崎市在中）</p>
+            <h3 class="section__voice__subtitle">理想にぴったりのシンプルな 家づくりがここに。</h3>
+            <p class="section__voice__desc">
+              コンセプトが自分たちの理想の暮らしにぴったり合っていると感じました。シンプルな家づくりだからこそ、住む人が主役になれるという考え方に共感できましたね。
+            </p>
+          </article>
+
+          <article class="section__voice__item">
+            <figure class="section__voice__figure">
+              <img src="images/voice-2.jpg" alt="" class="section__voice__img">
+            </figure>
+            <p class="section__voice__name">B様（刈谷市在中）</p>
+            <h3 class="section__voice__subtitle">追加費用の不安がなくなりました。</h3>
+            <p class="section__voice__desc">
+              不動産屋では後から地盤改良費などの追加費用がかかり、予算が膨らむこともありました。でもライフスタイルセンターでは、最初から土地選びと費用の全体像を説明してもらえたので安心でした。
+            </p>
+          </article>
+
+          <article class="section__voice__item">
+            <figure class="section__voice__figure">
+              <img src="images/voice-3.jpg" alt="" class="section__voice__img">
+            </figure>
+            <p class="section__voice__name">C様（豊田市在中）</p>
+            <h3 class="section__voice__subtitle">理想の土地に理想の住まいが 完成しました。</h3>
+            <p class="section__voice__desc">
+              ライフスタイルセンターでは、土地の他にも建物にかける予算をしっかり見極めながら、全体のコストコントロールをしてくれました。そのため理想のスタイリッシュなデザイン住宅が、しっかり予算内で収まりました！
+            </p>
+          </article>
+        </div>
+
+        <a href="#" class="section__voice__btn">もっと見る</a>
+      </div>
+    </section>
+
+    <!-- エリア -->
+    <section class="section__area" id="area">
+      <div class="section__area__inner">
+        <div class="section__area__header">
+          <h2 class="section__area__title">Examples Title</h2>
+        </div>
+
+        <figure class="section__area__figure">
+          <img src="images/map.jpg" alt="対応エリアマップ" class="section__area__img">
+        </figure>
+
+        <div class="section__area__scroll">
+          <p class="section__area__txt">
+            株式会社◯◯◯◯（以下『当社』といいます。）は、個人情報取扱事業者として個人情報保護法に関連する法令を厳守し、お客様からご提供いただく個人情報を、最新の注意を払って取り扱います。<br><br>
+            1．個人情報について<br>
+            個人情報とは、お客様のお名前、ご年齢、お電話番号、E-Mailアドレス、ご住所、その他お客様から提供を受けた情報のうち、１つまたは複数を組み合わせることにより、お客様個人を特定できることのできる情報をいいます。<br><br>
+            2．個人情報の取得方法<br>
+            当社は適法かつ公正な手段によってお客様の個人情報を取得いたします。また
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 実績 -->
+    <section class="section__numbers" id="numbers">
+      <div class="section__numbers__inner">
+        <div class="section__numbers__header">
+          <h2 class="section__numbers__title">Examples Title</h2>
+        </div>
+
+        <figure class="section__numbers__figure">
+          <img src="images/graph.jpg" alt="アーキテックス実績グラフ" class="section__numbers__img">
+        </figure>
+
+        <h3 class="section__numbers__subtitle">創業25年連続増収・増益。</h3>
+        <p class="section__numbers__desc">
+          不動産事業から、分譲、リノベーション、注文住宅まで、住まいのすべてに関わりながら、現在では、年間1万件以上の施工実績を誇ります。「SIMPLE is...」は、創業以来25年連続で増収・増益を実現しているアーキテックスグループの一員です。
+        </p>
+      </div>
+    </section>
+
+    <!-- 世界観 -->
+    <section class="section__quality" id="quality">
+      <div class="section__quality__inner">
+        <div class="section__quality__header">
+          <h2 class="section__quality__title">Examples Title</h2>
+        </div>
+
+        <div class="section__quality__list">
+          <article class="section__quality__item">
+            <figure class="section__quality__figure section__quality__figure--tall">
+              <img src="images/quality-1.jpg" alt="" class="section__quality__img">
+            </figure>
+            <h3 class="section__quality__subtitle">外に閉じ、内に開く設計思想</h3>
+            <p class="section__quality__desc">
+              外からの視線を遮りながら、内部では光と風を豊かに取り込む住まい。中庭を活用し、プライバシーを守りつつ開放感を生み出します。
+            </p>
+          </article>
+
+          <article class="section__quality__item">
+            <figure class="section__quality__figure">
+              <img src="images/quality-2.jpg" alt="" class="section__quality__img">
+            </figure>
+            <h3 class="section__quality__subtitle">反射光を暮らしの中へ</h3>
+            <p class="section__quality__desc">
+              直射日光ではなく、壁や天井で反射させた柔らかな光を室内に取り込むことで、自然な明るさと陰影を演出。
+            </p>
+          </article>
+
+          <article class="section__quality__item">
+            <figure class="section__quality__figure section__quality__figure--tall">
+              <img src="images/quality-3.jpg" alt="" class="section__quality__img">
+            </figure>
+            <h3 class="section__quality__subtitle">卓越風を取り込んだ、 風が薫る住まい。</h3>
+            <p class="section__quality__desc">
+              地域の風の流れを活かし、気圧差を利用して家の中に自然な通風を生み出す設計。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- カタログCTA -->
+    <section class="section__cta section__cta--catalog">
+      <div class="section__cta__inner">
+        <div class="section__cta__badge">CONCEPT CATALOG</div>
+        <h2 class="section__cta__title">
+          続きはSIMPLE is...の コンセプトカタログでお届けします。
+        </h2>
+        <p class="section__cta__desc">
+          新しい住まいづくりがよく分かる「無料のカタログ」をぜひご請求ください！カタログには、公式HPでも紹介されていない情報が多数掲載されています。
+        </p>
+        <figure class="section__cta__figure">
+          <img src="images/catalog.jpg" alt="コンセプトカタログ" class="section__cta__img">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 資料請求フォーム -->
+    <section class="section__form" id="form">
+      <div class="section__form__inner">
+        <div class="section__form__header">
+          <h2 class="section__form__title">Examples Title</h2>
+          <p class="section__form__lead">
+            シンプルに豊かにくらすためのコンセプトブックを郵送致します。 すぐにご覧いただけるよう、ダウンロードURLはメールでお送りいたします。
+          </p>
+        </div>
+
+        <form class="section__form__form" action="#" method="post">
+          <div class="section__form__row">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--required">必須</span>
+              お名前
+            </label>
+            <input type="text" class="section__form__input" placeholder="山田 太郎" required>
+          </div>
+
+          <div class="section__form__row">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--required">必須</span>
+              メールアドレス
+            </label>
+            <input type="email" class="section__form__input" placeholder="xxx@gmail.com" required>
+          </div>
+
+          <div class="section__form__row">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--required">必須</span>
+              電話番号
+            </label>
+            <input type="tel" class="section__form__input" placeholder="000-000-0000" required>
+          </div>
+
+          <div class="section__form__row">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--optional">任意</span>
+              お問い合わせ内容
+            </label>
+            <textarea class="section__form__textarea" placeholder="例）&#10;今住んでいる家が古くなったので建て替えがしたい"></textarea>
+          </div>
+
+          <div class="section__form__row section__form__row--flex">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--optional">任意</span>
+              郵便番号
+            </label>
+            <div class="section__form__postal">
+              <input type="text" class="section__form__input section__form__input--postal" placeholder="123-4567">
+              <button type="button" class="section__form__btn-search">住所検索</button>
+            </div>
+          </div>
+
+          <div class="section__form__row">
+            <label class="section__form__label">
+              <span class="section__form__badge section__form__badge--optional">任意</span>
+              住所
+            </label>
+            <input type="text" class="section__form__input" placeholder="◯◯県◯◯市">
+          </div>
+
+          <div class="section__form__privacy">
+            <div class="section__form__scroll">
+              <p class="section__form__txt">
+                株式会社◯◯◯◯（以下『当社』といいます。）は、個人情報取扱事業者として個人情報保護法に関連する法令を厳守し、お客様からご提供いただく個人情報を、最新の注意を払って取り扱います。<br><br>
+                1．個人情報について<br>
+                個人情報とは、お客様のお名前、ご年齢、お電話番号、E-Mailアドレス、ご住所、その他お客様から提供を受けた情報のうち、１つまたは複数を組み合わせることにより、お客様個人を特定できることのできる情報をいいます。<br><br>
+                2．個人情報の取得方法<br>
+                当社は適法かつ公正な手段によってお客様の個人情報を取得いたします。また
+              </p>
+            </div>
+          </div>
+
+          <div class="section__form__checkbox">
+            <label class="section__form__checkbox-label">
+              <input type="checkbox" class="section__form__checkbox-input" required>
+              プライバシーポリシーに同意する。
+            </label>
+          </div>
+
+          <button type="submit" class="section__form__btn">送信</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 運営会社 -->
+    <section class="section__company" id="company">
+      <div class="section__company__inner">
+        <div class="section__company__header">
+          <h2 class="section__company__title">Examples Title</h2>
+        </div>
+
+        <p class="section__company__lead">
+          このコピーはダミーです。このコピーはダミーです。このコピーはダミーです。このコピーはダミこのコピーはダミーです。このコピーはダミーです。このコピーはダミー
+        </p>
+
+        <dl class="section__company__list">
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+          <div class="section__company__row">
+            <dt class="section__company__label">事業内容</dt>
+            <dd class="section__company__value">ここにテキストが入ります</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <p class="footer__copy">&copy; 2024 SIMPLE is...</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
